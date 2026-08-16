@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { useNotesStore } from "../store/notesStore";
-import type { SeedNote } from "../types/note";
+import { parseSeedFile } from "../utils/parseSeedFile";
 
 export function useSeedBoard() {
   const hasSeeded = useNotesStore((s) => s.hasSeeded);
@@ -13,10 +13,13 @@ export function useSeedBoard() {
     let cancelled = false;
 
     fetch("/seed-notes.json")
-      .then((res) => res.json())
-      .then((data: SeedNote[]) => {
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then((data: unknown) => {
         if (!cancelled) {
-          loadSeedNotes(data);
+          loadSeedNotes(parseSeedFile(data));
         }
       })
       .catch((err) => {

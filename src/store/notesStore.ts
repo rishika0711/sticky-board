@@ -96,14 +96,14 @@ export const useNotesStore = create<NotesState>()(
             state.notes = {};
             let maxZ = 0;
             for (const seed of seedNotes) {
-              const id = uuidv4();
+              const id = seed.id ?? uuidv4();
               maxZ = Math.max(maxZ, seed.zIndex);
               state.notes[id] = {
                 id,
                 x: seed.x,
                 y: seed.y,
-                width: seed.width,
-                height: seed.height,
+                width: seed.width ?? DEFAULT_NOTE_WIDTH,
+                height: seed.height ?? DEFAULT_NOTE_HEIGHT,
                 text: seed.text,
                 color: seed.color,
                 zIndex: seed.zIndex,
@@ -121,7 +121,7 @@ export const useNotesStore = create<NotesState>()(
       },
     ),
     {
-      name: "sticky-board-v1",
+      name: "sticky-board-v2",
       partialize: temporalPartialize,
     },
   ),

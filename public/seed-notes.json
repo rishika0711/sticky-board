@@ -1,1082 +1,1085 @@
-[
-  {
-    "x": 1511,
-    "y": 324,
-    "width": 208,
-    "height": 194,
-    "text": "Review API design",
-    "color": "yellow",
-    "zIndex": 1
-  },
-  {
-    "x": 1194,
-    "y": 1511,
-    "width": 266,
-    "height": 131,
-    "text": "Fix drag jitter",
-    "color": "pink",
-    "zIndex": 2
-  },
-  {
-    "x": 625,
-    "y": 1628,
-    "width": 258,
-    "height": 154,
-    "text": "Ship sticky board",
-    "color": "green",
-    "zIndex": 3
-  },
-  {
-    "x": 2529,
-    "y": 581,
-    "width": 210,
-    "height": 191,
-    "text": "Call design sync",
-    "color": "blue",
-    "zIndex": 4
-  },
-  {
-    "x": 2102,
-    "y": 1668,
-    "width": 161,
-    "height": 146,
-    "text": "Update README",
-    "color": "yellow",
-    "zIndex": 5
-  },
-  {
-    "x": 574,
-    "y": 434,
-    "width": 166,
-    "height": 134,
-    "text": "Pair on perf pass",
-    "color": "pink",
-    "zIndex": 6
-  },
-  {
-    "x": 1584,
-    "y": 1075,
-    "width": 250,
-    "height": 167,
-    "text": "Write tests later",
-    "color": "green",
-    "zIndex": 7
-  },
-  {
-    "x": 2197,
-    "y": 1032,
-    "width": 180,
-    "height": 159,
-    "text": "Buy more markers",
-    "color": "blue",
-    "zIndex": 8
-  },
-  {
-    "x": 1088,
-    "y": 792,
-    "width": 160,
-    "height": 159,
-    "text": "Brainstorm onboarding",
-    "color": "yellow",
-    "zIndex": 9
-  },
-  {
-    "x": 2686,
-    "y": 570,
-    "width": 223,
-    "height": 175,
-    "text": "Refactor store layer",
-    "color": "pink",
-    "zIndex": 10
-  },
-  {
-    "x": 2457,
-    "y": 773,
-    "width": 249,
-    "height": 142,
-    "text": "Check z-index stacking",
-    "color": "green",
-    "zIndex": 11
-  },
-  {
-    "x": 1061,
-    "y": 392,
-    "width": 221,
-    "height": 147,
-    "text": "Lunch with team",
-    "color": "blue",
-    "zIndex": 12
-  },
-  {
-    "x": 1125,
-    "y": 1105,
-    "width": 170,
-    "height": 135,
-    "text": "Document edge cases",
-    "color": "yellow",
-    "zIndex": 13
-  },
-  {
-    "x": 362,
-    "y": 1792,
-    "width": 166,
-    "height": 185,
-    "text": "Investigate undo history",
-    "color": "pink",
-    "zIndex": 14
-  },
-  {
-    "x": 1290,
-    "y": 233,
-    "width": 243,
-    "height": 193,
-    "text": "Sketch wall layout",
-    "color": "green",
-    "zIndex": 15
-  },
-  {
-    "x": 307,
-    "y": 1092,
-    "width": 209,
-    "height": 110,
-    "text": "User interview notes",
-    "color": "blue",
-    "zIndex": 16
-  },
-  {
-    "x": 514,
-    "y": 186,
-    "width": 266,
-    "height": 113,
-    "text": "Reduce re-renders",
-    "color": "yellow",
-    "zIndex": 17
-  },
-  {
-    "x": 440,
-    "y": 156,
-    "width": 276,
-    "height": 102,
-    "text": "QA Chrome trackpad",
-    "color": "pink",
-    "zIndex": 18
-  },
-  {
-    "x": 2268,
-    "y": 1092,
-    "width": 202,
-    "height": 102,
-    "text": "Prepare demo",
-    "color": "green",
-    "zIndex": 19
-  },
-  {
-    "x": 2282,
-    "y": 1194,
-    "width": 183,
-    "height": 145,
-    "text": "Merge when green",
-    "color": "blue",
-    "zIndex": 20
-  },
-  {
-    "x": 1070,
-    "y": 99,
-    "width": 276,
-    "height": 137,
-    "text": "Note to self: sleep",
-    "color": "yellow",
-    "zIndex": 21
-  },
-  {
-    "x": 1508,
-    "y": 211,
-    "width": 197,
-    "height": 192,
-    "text": "Review API design",
-    "color": "pink",
-    "zIndex": 22
-  },
-  {
-    "x": 1901,
-    "y": 1081,
-    "width": 240,
-    "height": 145,
-    "text": "Fix drag jitter #22",
-    "color": "green",
-    "zIndex": 23
-  },
-  {
-    "x": 1751,
-    "y": 543,
-    "width": 270,
-    "height": 135,
-    "text": "Ship sticky board #23",
-    "color": "blue",
-    "zIndex": 24
-  },
-  {
-    "x": 2793,
-    "y": 409,
-    "width": 175,
-    "height": 120,
-    "text": "Call design sync #24",
-    "color": "yellow",
-    "zIndex": 25
-  },
-  {
-    "x": 2677,
-    "y": 1554,
-    "width": 200,
-    "height": 166,
-    "text": "Update README #25",
-    "color": "pink",
-    "zIndex": 26
-  },
-  {
-    "x": 2189,
-    "y": 1659,
-    "width": 250,
-    "height": 185,
-    "text": "Pair on perf pass #26",
-    "color": "green",
-    "zIndex": 27
-  },
-  {
-    "x": 2128,
-    "y": 452,
-    "width": 171,
-    "height": 141,
-    "text": "Write tests later #27",
-    "color": "blue",
-    "zIndex": 28
-  },
-  {
-    "x": 351,
-    "y": 482,
-    "width": 186,
-    "height": 133,
-    "text": "Buy more markers #28",
-    "color": "yellow",
-    "zIndex": 29
-  },
-  {
-    "x": 212,
-    "y": 663,
-    "width": 262,
-    "height": 164,
-    "text": "Brainstorm onboarding #29",
-    "color": "pink",
-    "zIndex": 30
-  },
-  {
-    "x": 123,
-    "y": 467,
-    "width": 217,
-    "height": 126,
-    "text": "Refactor store layer #30",
-    "color": "green",
-    "zIndex": 31
-  },
-  {
-    "x": 1627,
-    "y": 228,
-    "width": 276,
-    "height": 143,
-    "text": "Check z-index stacking #31",
-    "color": "blue",
-    "zIndex": 32
-  },
-  {
-    "x": 475,
-    "y": 56,
-    "width": 228,
-    "height": 142,
-    "text": "Lunch with team #32",
-    "color": "yellow",
-    "zIndex": 33
-  },
-  {
-    "x": 1761,
-    "y": 220,
-    "width": 263,
-    "height": 172,
-    "text": "Document edge cases #33",
-    "color": "pink",
-    "zIndex": 34
-  },
-  {
-    "x": 2024,
-    "y": 1646,
-    "width": 243,
-    "height": 187,
-    "text": "Investigate undo history #34",
-    "color": "green",
-    "zIndex": 35
-  },
-  {
-    "x": 1080,
-    "y": 1221,
-    "width": 193,
-    "height": 192,
-    "text": "Sketch wall layout #35",
-    "color": "blue",
-    "zIndex": 36
-  },
-  {
-    "x": 105,
-    "y": 689,
-    "width": 215,
-    "height": 189,
-    "text": "User interview notes #36",
-    "color": "yellow",
-    "zIndex": 37
-  },
-  {
-    "x": 2026,
-    "y": 1508,
-    "width": 264,
-    "height": 174,
-    "text": "Reduce re-renders #37",
-    "color": "pink",
-    "zIndex": 38
-  },
-  {
-    "x": 1557,
-    "y": 1104,
-    "width": 212,
-    "height": 105,
-    "text": "QA Chrome trackpad #38",
-    "color": "green",
-    "zIndex": 39
-  },
-  {
-    "x": 2640,
-    "y": 14,
-    "width": 270,
-    "height": 130,
-    "text": "Prepare demo #39",
-    "color": "blue",
-    "zIndex": 40
-  },
-  {
-    "x": 602,
-    "y": 1090,
-    "width": 233,
-    "height": 123,
-    "text": "Merge when green #40",
-    "color": "yellow",
-    "zIndex": 41
-  },
-  {
-    "x": 1966,
-    "y": 309,
-    "width": 271,
-    "height": 145,
-    "text": "Note to self: sleep #41",
-    "color": "pink",
-    "zIndex": 42
-  },
-  {
-    "x": 2275,
-    "y": 794,
-    "width": 241,
-    "height": 183,
-    "text": "Review API design #42",
-    "color": "green",
-    "zIndex": 43
-  },
-  {
-    "x": 580,
-    "y": 1257,
-    "width": 160,
-    "height": 117,
-    "text": "Fix drag jitter #43",
-    "color": "blue",
-    "zIndex": 44
-  },
-  {
-    "x": 678,
-    "y": 292,
-    "width": 182,
-    "height": 132,
-    "text": "Ship sticky board #44",
-    "color": "yellow",
-    "zIndex": 45
-  },
-  {
-    "x": 121,
-    "y": 1421,
-    "width": 218,
-    "height": 183,
-    "text": "Call design sync #45",
-    "color": "pink",
-    "zIndex": 46
-  },
-  {
-    "x": 249,
-    "y": 976,
-    "width": 266,
-    "height": 101,
-    "text": "Update README #46",
-    "color": "green",
-    "zIndex": 47
-  },
-  {
-    "x": 316,
-    "y": 824,
-    "width": 193,
-    "height": 112,
-    "text": "Pair on perf pass #47",
-    "color": "blue",
-    "zIndex": 48
-  },
-  {
-    "x": 2522,
-    "y": 104,
-    "width": 266,
-    "height": 111,
-    "text": "Write tests later #48",
-    "color": "yellow",
-    "zIndex": 49
-  },
-  {
-    "x": 2115,
-    "y": 902,
-    "width": 211,
-    "height": 176,
-    "text": "Buy more markers #49",
-    "color": "pink",
-    "zIndex": 50
-  },
-  {
-    "x": 1299,
-    "y": 361,
-    "width": 265,
-    "height": 149,
-    "text": "Brainstorm onboarding #50",
-    "color": "green",
-    "zIndex": 51
-  },
-  {
-    "x": 788,
-    "y": 386,
-    "width": 198,
-    "height": 180,
-    "text": "Refactor store layer #51",
-    "color": "blue",
-    "zIndex": 52
-  },
-  {
-    "x": 1892,
-    "y": 152,
-    "width": 262,
-    "height": 177,
-    "text": "Check z-index stacking #52",
-    "color": "yellow",
-    "zIndex": 53
-  },
-  {
-    "x": 770,
-    "y": 583,
-    "width": 257,
-    "height": 143,
-    "text": "Lunch with team #53",
-    "color": "pink",
-    "zIndex": 54
-  },
-  {
-    "x": 301,
-    "y": 871,
-    "width": 189,
-    "height": 132,
-    "text": "Document edge cases #54",
-    "color": "green",
-    "zIndex": 55
-  },
-  {
-    "x": 501,
-    "y": 172,
-    "width": 170,
-    "height": 143,
-    "text": "Investigate undo history #55",
-    "color": "blue",
-    "zIndex": 56
-  },
-  {
-    "x": 873,
-    "y": 1565,
-    "width": 273,
-    "height": 191,
-    "text": "Sketch wall layout #56",
-    "color": "yellow",
-    "zIndex": 57
-  },
-  {
-    "x": 618,
-    "y": 1600,
-    "width": 256,
-    "height": 129,
-    "text": "User interview notes #57",
-    "color": "pink",
-    "zIndex": 58
-  },
-  {
-    "x": 1586,
-    "y": 1408,
-    "width": 271,
-    "height": 170,
-    "text": "Reduce re-renders #58",
-    "color": "green",
-    "zIndex": 59
-  },
-  {
-    "x": 2490,
-    "y": 222,
-    "width": 215,
-    "height": 131,
-    "text": "QA Chrome trackpad #59",
-    "color": "blue",
-    "zIndex": 60
-  },
-  {
-    "x": 2594,
-    "y": 702,
-    "width": 200,
-    "height": 183,
-    "text": "Prepare demo #60",
-    "color": "yellow",
-    "zIndex": 61
-  },
-  {
-    "x": 1279,
-    "y": 841,
-    "width": 213,
-    "height": 124,
-    "text": "Merge when green #61",
-    "color": "pink",
-    "zIndex": 62
-  },
-  {
-    "x": 1606,
-    "y": 680,
-    "width": 194,
-    "height": 120,
-    "text": "Note to self: sleep #62",
-    "color": "green",
-    "zIndex": 63
-  },
-  {
-    "x": 2365,
-    "y": 1612,
-    "width": 196,
-    "height": 142,
-    "text": "Review API design #63",
-    "color": "blue",
-    "zIndex": 64
-  },
-  {
-    "x": 147,
-    "y": 823,
-    "width": 202,
-    "height": 154,
-    "text": "Fix drag jitter #64",
-    "color": "yellow",
-    "zIndex": 65
-  },
-  {
-    "x": 1671,
-    "y": 1508,
-    "width": 199,
-    "height": 137,
-    "text": "Ship sticky board #65",
-    "color": "pink",
-    "zIndex": 66
-  },
-  {
-    "x": 2467,
-    "y": 1423,
-    "width": 215,
-    "height": 170,
-    "text": "Call design sync #66",
-    "color": "green",
-    "zIndex": 67
-  },
-  {
-    "x": 1935,
-    "y": 630,
-    "width": 176,
-    "height": 186,
-    "text": "Update README #67",
-    "color": "blue",
-    "zIndex": 68
-  },
-  {
-    "x": 579,
-    "y": 1087,
-    "width": 181,
-    "height": 144,
-    "text": "Pair on perf pass #68",
-    "color": "yellow",
-    "zIndex": 69
-  },
-  {
-    "x": 2602,
-    "y": 1708,
-    "width": 213,
-    "height": 199,
-    "text": "Write tests later #69",
-    "color": "pink",
-    "zIndex": 70
-  },
-  {
-    "x": 1010,
-    "y": 872,
-    "width": 212,
-    "height": 110,
-    "text": "Buy more markers #70",
-    "color": "green",
-    "zIndex": 71
-  },
-  {
-    "x": 1874,
-    "y": 684,
-    "width": 229,
-    "height": 167,
-    "text": "Brainstorm onboarding #71",
-    "color": "blue",
-    "zIndex": 72
-  },
-  {
-    "x": 614,
-    "y": 1436,
-    "width": 270,
-    "height": 128,
-    "text": "Refactor store layer #72",
-    "color": "yellow",
-    "zIndex": 73
-  },
-  {
-    "x": 518,
-    "y": 1417,
-    "width": 253,
-    "height": 147,
-    "text": "Check z-index stacking #73",
-    "color": "pink",
-    "zIndex": 74
-  },
-  {
-    "x": 2341,
-    "y": 666,
-    "width": 240,
-    "height": 199,
-    "text": "Lunch with team #74",
-    "color": "green",
-    "zIndex": 75
-  },
-  {
-    "x": 907,
-    "y": 1621,
-    "width": 265,
-    "height": 148,
-    "text": "Document edge cases #75",
-    "color": "blue",
-    "zIndex": 76
-  },
-  {
-    "x": 1928,
-    "y": 1358,
-    "width": 215,
-    "height": 118,
-    "text": "Investigate undo history #76",
-    "color": "yellow",
-    "zIndex": 77
-  },
-  {
-    "x": 376,
-    "y": 827,
-    "width": 162,
-    "height": 118,
-    "text": "Sketch wall layout #77",
-    "color": "pink",
-    "zIndex": 78
-  },
-  {
-    "x": 327,
-    "y": 1630,
-    "width": 174,
-    "height": 127,
-    "text": "User interview notes #78",
-    "color": "green",
-    "zIndex": 79
-  },
-  {
-    "x": 1559,
-    "y": 1202,
-    "width": 175,
-    "height": 163,
-    "text": "Reduce re-renders #79",
-    "color": "blue",
-    "zIndex": 80
-  },
-  {
-    "x": 2573,
-    "y": 824,
-    "width": 246,
-    "height": 129,
-    "text": "QA Chrome trackpad #80",
-    "color": "yellow",
-    "zIndex": 81
-  },
-  {
-    "x": 1868,
-    "y": 977,
-    "width": 172,
-    "height": 166,
-    "text": "Prepare demo #81",
-    "color": "pink",
-    "zIndex": 82
-  },
-  {
-    "x": 571,
-    "y": 1009,
-    "width": 243,
-    "height": 192,
-    "text": "Merge when green #82",
-    "color": "green",
-    "zIndex": 83
-  },
-  {
-    "x": 539,
-    "y": 1412,
-    "width": 169,
-    "height": 114,
-    "text": "Note to self: sleep #83",
-    "color": "blue",
-    "zIndex": 84
-  },
-  {
-    "x": 901,
-    "y": 1618,
-    "width": 213,
-    "height": 132,
-    "text": "Review API design #84",
-    "color": "yellow",
-    "zIndex": 85
-  },
-  {
-    "x": 2388,
-    "y": 123,
-    "width": 202,
-    "height": 123,
-    "text": "Fix drag jitter #85",
-    "color": "pink",
-    "zIndex": 86
-  },
-  {
-    "x": 769,
-    "y": 387,
-    "width": 258,
-    "height": 134,
-    "text": "Ship sticky board #86",
-    "color": "green",
-    "zIndex": 87
-  },
-  {
-    "x": 2123,
-    "y": 1555,
-    "width": 162,
-    "height": 102,
-    "text": "Call design sync #87",
-    "color": "blue",
-    "zIndex": 88
-  },
-  {
-    "x": 338,
-    "y": 1779,
-    "width": 274,
-    "height": 175,
-    "text": "Update README #88",
-    "color": "yellow",
-    "zIndex": 89
-  },
-  {
-    "x": 2456,
-    "y": 1644,
-    "width": 199,
-    "height": 167,
-    "text": "Pair on perf pass #89",
-    "color": "pink",
-    "zIndex": 90
-  },
-  {
-    "x": 702,
-    "y": 1759,
-    "width": 225,
-    "height": 141,
-    "text": "Write tests later #90",
-    "color": "green",
-    "zIndex": 91
-  },
-  {
-    "x": 86,
-    "y": 186,
-    "width": 173,
-    "height": 114,
-    "text": "Buy more markers #91",
-    "color": "blue",
-    "zIndex": 92
-  },
-  {
-    "x": 998,
-    "y": 614,
-    "width": 271,
-    "height": 104,
-    "text": "Brainstorm onboarding #92",
-    "color": "yellow",
-    "zIndex": 93
-  },
-  {
-    "x": 1484,
-    "y": 1125,
-    "width": 213,
-    "height": 133,
-    "text": "Refactor store layer #93",
-    "color": "pink",
-    "zIndex": 94
-  },
-  {
-    "x": 992,
-    "y": 1408,
-    "width": 245,
-    "height": 139,
-    "text": "Check z-index stacking #94",
-    "color": "green",
-    "zIndex": 95
-  },
-  {
-    "x": 1792,
-    "y": 1139,
-    "width": 270,
-    "height": 170,
-    "text": "Lunch with team #95",
-    "color": "blue",
-    "zIndex": 96
-  },
-  {
-    "x": 63,
-    "y": 454,
-    "width": 242,
-    "height": 105,
-    "text": "Document edge cases #96",
-    "color": "yellow",
-    "zIndex": 97
-  },
-  {
-    "x": 2133,
-    "y": 952,
-    "width": 170,
-    "height": 108,
-    "text": "Investigate undo history #97",
-    "color": "pink",
-    "zIndex": 98
-  },
-  {
-    "x": 1832,
-    "y": 1321,
-    "width": 232,
-    "height": 138,
-    "text": "Sketch wall layout #98",
-    "color": "green",
-    "zIndex": 99
-  },
-  {
-    "x": 2131,
-    "y": 173,
-    "width": 243,
-    "height": 118,
-    "text": "User interview notes #99",
-    "color": "blue",
-    "zIndex": 100
-  },
-  {
-    "x": 2676,
-    "y": 1214,
-    "width": 212,
-    "height": 166,
-    "text": "Reduce re-renders #100",
-    "color": "yellow",
-    "zIndex": 101
-  },
-  {
-    "x": 277,
-    "y": 869,
-    "width": 173,
-    "height": 186,
-    "text": "QA Chrome trackpad #101",
-    "color": "pink",
-    "zIndex": 102
-  },
-  {
-    "x": 2794,
-    "y": 23,
-    "width": 182,
-    "height": 157,
-    "text": "Prepare demo #102",
-    "color": "green",
-    "zIndex": 103
-  },
-  {
-    "x": 2783,
-    "y": 378,
-    "width": 208,
-    "height": 141,
-    "text": "Merge when green #103",
-    "color": "blue",
-    "zIndex": 104
-  },
-  {
-    "x": 1423,
-    "y": 916,
-    "width": 201,
-    "height": 163,
-    "text": "Note to self: sleep #104",
-    "color": "yellow",
-    "zIndex": 105
-  },
-  {
-    "x": 731,
-    "y": 461,
-    "width": 166,
-    "height": 187,
-    "text": "Review API design #105",
-    "color": "pink",
-    "zIndex": 106
-  },
-  {
-    "x": 2486,
-    "y": 747,
-    "width": 236,
-    "height": 121,
-    "text": "Fix drag jitter #106",
-    "color": "green",
-    "zIndex": 107
-  },
-  {
-    "x": 741,
-    "y": 651,
-    "width": 226,
-    "height": 118,
-    "text": "Ship sticky board #107",
-    "color": "blue",
-    "zIndex": 108
-  },
-  {
-    "x": 1452,
-    "y": 89,
-    "width": 200,
-    "height": 194,
-    "text": "Call design sync #108",
-    "color": "yellow",
-    "zIndex": 109
-  },
-  {
-    "x": 2563,
-    "y": 319,
-    "width": 179,
-    "height": 162,
-    "text": "Update README #109",
-    "color": "pink",
-    "zIndex": 110
-  },
-  {
-    "x": 852,
-    "y": 1078,
-    "width": 265,
-    "height": 118,
-    "text": "Pair on perf pass #110",
-    "color": "green",
-    "zIndex": 111
-  },
-  {
-    "x": 1185,
-    "y": 1463,
-    "width": 165,
-    "height": 169,
-    "text": "Write tests later #111",
-    "color": "blue",
-    "zIndex": 112
-  },
-  {
-    "x": 131,
-    "y": 427,
-    "width": 229,
-    "height": 179,
-    "text": "Buy more markers #112",
-    "color": "yellow",
-    "zIndex": 113
-  },
-  {
-    "x": 2202,
-    "y": 488,
-    "width": 264,
-    "height": 141,
-    "text": "Brainstorm onboarding #113",
-    "color": "pink",
-    "zIndex": 114
-  },
-  {
-    "x": 186,
-    "y": 475,
-    "width": 264,
-    "height": 119,
-    "text": "Refactor store layer #114",
-    "color": "green",
-    "zIndex": 115
-  },
-  {
-    "x": 2284,
-    "y": 1182,
-    "width": 217,
-    "height": 141,
-    "text": "Check z-index stacking #115",
-    "color": "blue",
-    "zIndex": 116
-  },
-  {
-    "x": 869,
-    "y": 258,
-    "width": 231,
-    "height": 112,
-    "text": "Lunch with team #116",
-    "color": "yellow",
-    "zIndex": 117
-  },
-  {
-    "x": 2155,
-    "y": 727,
-    "width": 273,
-    "height": 198,
-    "text": "Document edge cases #117",
-    "color": "pink",
-    "zIndex": 118
-  },
-  {
-    "x": 1,
-    "y": 547,
-    "width": 228,
-    "height": 130,
-    "text": "Investigate undo history #118",
-    "color": "green",
-    "zIndex": 119
-  },
-  {
-    "x": 2130,
-    "y": 1233,
-    "width": 201,
-    "height": 162,
-    "text": "Sketch wall layout #119",
-    "color": "blue",
-    "zIndex": 120
-  }
-]
+{
+  "version": 1,
+  "notes": [
+    {
+      "id": "n_000",
+      "text": "Migrate staging deploy\np1 from support",
+      "x": 217,
+      "y": 168,
+      "color": "#FFD8A8",
+      "z": 0,
+      "createdAt": "2026-08-02T14:37:00.000Z"
+    },
+    {
+      "id": "n_001",
+      "text": "Fix CSV import\nbefore Friday",
+      "x": 173,
+      "y": 196,
+      "color": "#C7CEEA",
+      "z": 1,
+      "createdAt": "2026-08-07T10:15:00.000Z"
+    },
+    {
+      "id": "n_002",
+      "text": "Review session timeout\np1 from support",
+      "x": 262,
+      "y": 1178,
+      "color": "#FFE066",
+      "z": 2,
+      "createdAt": "2026-08-04T19:40:00.000Z"
+    },
+    {
+      "id": "n_003",
+      "text": "Chase onboarding email\np1 from support",
+      "x": 223,
+      "y": 472,
+      "color": "#FFE066",
+      "z": 3,
+      "createdAt": "2026-08-09T11:18:00.000Z"
+    },
+    {
+      "id": "n_004",
+      "text": "Refactor staging deploy\n- blocked on design",
+      "x": 2358,
+      "y": 651,
+      "color": "#FFD8A8",
+      "z": 4,
+      "createdAt": "2026-08-14T19:11:00.000Z"
+    },
+    {
+      "id": "n_005",
+      "text": "Review pagination bug\nbefore Friday",
+      "x": 1545,
+      "y": 219,
+      "color": "#FFD8A8",
+      "z": 5,
+      "createdAt": "2026-08-12T10:36:00.000Z"
+    },
+    {
+      "id": "n_006",
+      "text": "Fix empty states\nbefore Friday",
+      "x": 2053,
+      "y": 1413,
+      "color": "#FFD8A8",
+      "z": 6,
+      "createdAt": "2026-08-07T14:29:00.000Z"
+    },
+    {
+      "id": "n_007",
+      "text": "Chase password reset\nlow priority",
+      "x": 1247,
+      "y": 528,
+      "color": "#FFB3BA",
+      "z": 7,
+      "createdAt": "2026-08-12T12:05:00.000Z"
+    },
+    {
+      "id": "n_008",
+      "text": "Chase mobile nav\nafter the release freeze",
+      "x": 1426,
+      "y": 1513,
+      "color": "#C7CEEA",
+      "z": 8,
+      "createdAt": "2026-08-05T18:04:00.000Z"
+    },
+    {
+      "id": "n_009",
+      "text": "Review CSV import\np1 from support",
+      "x": 695,
+      "y": 720,
+      "color": "#FFB3BA",
+      "z": 9,
+      "createdAt": "2026-08-08T15:02:00.000Z"
+    },
+    {
+      "id": "n_010",
+      "text": "Unblock invoice PDF export\nlow priority",
+      "x": 1413,
+      "y": 1443,
+      "color": "#B5EAD7",
+      "z": 10,
+      "createdAt": "2026-08-10T16:37:00.000Z"
+    },
+    {
+      "id": "n_011",
+      "text": "Sync on password reset\n- blocked on design",
+      "x": 403,
+      "y": 572,
+      "color": "#C7CEEA",
+      "z": 11,
+      "createdAt": "2026-08-12T19:04:00.000Z"
+    },
+    {
+      "id": "n_012",
+      "text": "Fix mobile nav\nafter the release freeze",
+      "x": 1185,
+      "y": 1487,
+      "color": "#C7CEEA",
+      "z": 12,
+      "createdAt": "2026-08-11T14:01:00.000Z"
+    },
+    {
+      "id": "n_013",
+      "text": "Test seed script\n(needs QA)",
+      "x": 499,
+      "y": 1031,
+      "color": "#FFE066",
+      "z": 13,
+      "createdAt": "2026-08-04T13:08:00.000Z"
+    },
+    {
+      "id": "n_014",
+      "text": "Estimate webhook retries\np1 from support",
+      "x": 1621,
+      "y": 1036,
+      "color": "#FFE066",
+      "z": 14,
+      "createdAt": "2026-08-03T16:25:00.000Z"
+    },
+    {
+      "id": "n_015",
+      "text": "Document image CDN cache\n(needs QA)",
+      "x": 1783,
+      "y": 1146,
+      "color": "#B5EAD7",
+      "z": 15,
+      "createdAt": "2026-08-12T15:22:00.000Z"
+    },
+    {
+      "id": "n_016",
+      "text": "Unblock rate limiter\nbefore Friday",
+      "x": 638,
+      "y": 189,
+      "color": "#FFB3BA",
+      "z": 16,
+      "createdAt": "2026-08-03T12:42:00.000Z"
+    },
+    {
+      "id": "n_017",
+      "text": "Draft checkout flow\nafter the release freeze",
+      "x": 766,
+      "y": 558,
+      "color": "#B5EAD7",
+      "z": 17,
+      "createdAt": "2026-08-01T11:26:00.000Z"
+    },
+    {
+      "id": "n_018",
+      "text": "Document seed script\nlow priority",
+      "x": 534,
+      "y": 1434,
+      "color": "#FFD8A8",
+      "z": 18,
+      "createdAt": "2026-08-10T19:43:00.000Z"
+    },
+    {
+      "id": "n_019",
+      "text": "Estimate onboarding email\nafter the release freeze",
+      "x": 2310,
+      "y": 823,
+      "color": "#C7CEEA",
+      "z": 19,
+      "createdAt": "2026-08-07T15:06:00.000Z"
+    },
+    {
+      "id": "n_020",
+      "text": "Test rate limiter",
+      "x": 800,
+      "y": 157,
+      "color": "#FFB3BA",
+      "z": 20,
+      "createdAt": "2026-08-08T11:07:00.000Z"
+    },
+    {
+      "id": "n_021",
+      "text": "Migrate empty states",
+      "x": 439,
+      "y": 20,
+      "color": "#FFD8A8",
+      "z": 21,
+      "createdAt": "2026-08-03T17:06:00.000Z"
+    },
+    {
+      "id": "n_022",
+      "text": "Migrate empty states",
+      "x": 308,
+      "y": 445,
+      "color": "#FFD8A8",
+      "z": 22,
+      "createdAt": "2026-08-07T11:40:00.000Z"
+    },
+    {
+      "id": "n_023",
+      "text": "Audit seed script\nlow priority",
+      "x": 1962,
+      "y": 271,
+      "color": "#FFE066",
+      "z": 23,
+      "createdAt": "2026-08-14T16:29:00.000Z"
+    },
+    {
+      "id": "n_024",
+      "text": "Test dark mode tokens\nasked Priya to confirm",
+      "x": 371,
+      "y": 315,
+      "color": "#FFE066",
+      "z": 24,
+      "createdAt": "2026-08-12T14:47:00.000Z"
+    },
+    {
+      "id": "n_025",
+      "text": "Audit dark mode tokens\n(needs QA)",
+      "x": 2134,
+      "y": 67,
+      "color": "#FFB3BA",
+      "z": 25,
+      "createdAt": "2026-08-09T14:09:00.000Z"
+    },
+    {
+      "id": "n_026",
+      "text": "Estimate session timeout",
+      "x": 2183,
+      "y": 630,
+      "color": "#FFE066",
+      "z": 26,
+      "createdAt": "2026-08-12T13:33:00.000Z"
+    },
+    {
+      "id": "n_027",
+      "text": "Migrate auth redirect\nlow priority",
+      "x": 932,
+      "y": 1110,
+      "color": "#FFD8A8",
+      "z": 27,
+      "createdAt": "2026-08-13T17:21:00.000Z"
+    },
+    {
+      "id": "n_028",
+      "text": "Unblock webhook retries\nbefore Friday",
+      "x": 1000,
+      "y": 840,
+      "color": "#FFB3BA",
+      "z": 28,
+      "createdAt": "2026-08-04T17:31:00.000Z"
+    },
+    {
+      "id": "n_029",
+      "text": "Migrate checkout flow",
+      "x": 1164,
+      "y": 987,
+      "color": "#B5EAD7",
+      "z": 29,
+      "createdAt": "2026-08-04T18:22:00.000Z"
+    },
+    {
+      "id": "n_030",
+      "text": "Test seed script\nlow priority",
+      "x": 349,
+      "y": 471,
+      "color": "#FFE066",
+      "z": 30,
+      "createdAt": "2026-08-04T16:12:00.000Z"
+    },
+    {
+      "id": "n_031",
+      "text": "Migrate pricing page copy\nafter the release freeze",
+      "x": 27,
+      "y": 1001,
+      "color": "#B5EAD7",
+      "z": 31,
+      "createdAt": "2026-08-13T19:05:00.000Z"
+    },
+    {
+      "id": "n_032",
+      "text": "Roll back search ranking\np1 from support",
+      "x": 836,
+      "y": 999,
+      "color": "#FFB3BA",
+      "z": 32,
+      "createdAt": "2026-08-07T19:21:00.000Z"
+    },
+    {
+      "id": "n_033",
+      "text": "Review rate limiter\nafter the release freeze",
+      "x": 1664,
+      "y": 1542,
+      "color": "#FFE066",
+      "z": 33,
+      "createdAt": "2026-08-12T11:10:00.000Z"
+    },
+    {
+      "id": "n_034",
+      "text": "Ship checkout flow\n(needs QA)",
+      "x": 1926,
+      "y": 1363,
+      "color": "#FFB3BA",
+      "z": 34,
+      "createdAt": "2026-08-10T18:30:00.000Z"
+    },
+    {
+      "id": "n_035",
+      "text": "Unblock seed script\n(needs QA)",
+      "x": 2267,
+      "y": 1142,
+      "color": "#FFB3BA",
+      "z": 35,
+      "createdAt": "2026-08-01T09:51:00.000Z"
+    },
+    {
+      "id": "n_036",
+      "text": "Estimate search ranking\n(needs QA)",
+      "x": 1796,
+      "y": 418,
+      "color": "#FFB3BA",
+      "z": 36,
+      "createdAt": "2026-08-01T13:13:00.000Z"
+    },
+    {
+      "id": "n_037",
+      "text": "Audit CSV import\nbefore Friday",
+      "x": 1355,
+      "y": 551,
+      "color": "#FFD8A8",
+      "z": 37,
+      "createdAt": "2026-08-07T11:03:00.000Z"
+    },
+    {
+      "id": "n_038",
+      "text": "Instrument seed script\nafter the release freeze",
+      "x": 2136,
+      "y": 881,
+      "color": "#FFD8A8",
+      "z": 38,
+      "createdAt": "2026-08-03T17:09:00.000Z"
+    },
+    {
+      "id": "n_039",
+      "text": "Document CSV import",
+      "x": 1822,
+      "y": 395,
+      "color": "#FFD8A8",
+      "z": 39,
+      "createdAt": "2026-08-01T11:11:00.000Z"
+    },
+    {
+      "id": "n_040",
+      "text": "Ship dark mode tokens\n- blocked on design",
+      "x": 2299,
+      "y": 146,
+      "color": "#B5EAD7",
+      "z": 40,
+      "createdAt": "2026-08-11T17:33:00.000Z"
+    },
+    {
+      "id": "n_041",
+      "text": "Document dark mode tokens\n- blocked on design",
+      "x": 2314,
+      "y": 136,
+      "color": "#FFB3BA",
+      "z": 41,
+      "createdAt": "2026-08-04T13:02:00.000Z"
+    },
+    {
+      "id": "n_042",
+      "text": "Sync on search ranking\nafter the release freeze",
+      "x": 2320,
+      "y": 77,
+      "color": "#FFE066",
+      "z": 42,
+      "createdAt": "2026-08-08T14:39:00.000Z"
+    },
+    {
+      "id": "n_043",
+      "text": "Document empty states\nbefore Friday",
+      "x": 1155,
+      "y": 946,
+      "color": "#FFD8A8",
+      "z": 43,
+      "createdAt": "2026-08-09T16:32:00.000Z"
+    },
+    {
+      "id": "n_044",
+      "text": "Draft CSV import\nasked Priya to confirm",
+      "x": 2311,
+      "y": 434,
+      "color": "#C7CEEA",
+      "z": 44,
+      "createdAt": "2026-08-03T15:07:00.000Z"
+    },
+    {
+      "id": "n_045",
+      "text": "Refactor password reset\nlow priority",
+      "x": 317,
+      "y": 1394,
+      "color": "#FFB3BA",
+      "z": 45,
+      "createdAt": "2026-08-07T10:13:00.000Z"
+    },
+    {
+      "id": "n_046",
+      "text": "Unblock mobile nav\n- blocked on design",
+      "x": 652,
+      "y": 1486,
+      "color": "#B5EAD7",
+      "z": 46,
+      "createdAt": "2026-08-03T13:56:00.000Z"
+    },
+    {
+      "id": "n_047",
+      "text": "Ship password reset\nbefore Friday",
+      "x": 405,
+      "y": 835,
+      "color": "#C7CEEA",
+      "z": 47,
+      "createdAt": "2026-08-03T19:53:00.000Z"
+    },
+    {
+      "id": "n_048",
+      "text": "Draft auth redirect\np1 from support",
+      "x": 2131,
+      "y": 847,
+      "color": "#B5EAD7",
+      "z": 48,
+      "createdAt": "2026-08-07T12:22:00.000Z"
+    },
+    {
+      "id": "n_049",
+      "text": "Migrate invoice PDF export\nlow priority",
+      "x": 99,
+      "y": 712,
+      "color": "#FFD8A8",
+      "z": 49,
+      "createdAt": "2026-08-08T16:45:00.000Z"
+    },
+    {
+      "id": "n_050",
+      "text": "Fix rate limiter\nlow priority",
+      "x": 2139,
+      "y": 1297,
+      "color": "#B5EAD7",
+      "z": 50,
+      "createdAt": "2026-08-09T10:07:00.000Z"
+    },
+    {
+      "id": "n_051",
+      "text": "Instrument webhook retries\n- blocked on design",
+      "x": 364,
+      "y": 563,
+      "color": "#B5EAD7",
+      "z": 51,
+      "createdAt": "2026-08-01T11:17:00.000Z"
+    },
+    {
+      "id": "n_052",
+      "text": "Sync on staging deploy\np1 from support",
+      "x": 1079,
+      "y": 851,
+      "color": "#FFB3BA",
+      "z": 52,
+      "createdAt": "2026-08-09T17:36:00.000Z"
+    },
+    {
+      "id": "n_053",
+      "text": "Test error toasts\n- blocked on design",
+      "x": 1163,
+      "y": 137,
+      "color": "#FFB3BA",
+      "z": 53,
+      "createdAt": "2026-08-07T10:17:00.000Z"
+    },
+    {
+      "id": "n_054",
+      "text": "Fix invoice PDF export\nasked Priya to confirm",
+      "x": 363,
+      "y": 1265,
+      "color": "#FFB3BA",
+      "z": 54,
+      "createdAt": "2026-08-02T13:55:00.000Z"
+    },
+    {
+      "id": "n_055",
+      "text": "Review password reset",
+      "x": 1409,
+      "y": 1152,
+      "color": "#C7CEEA",
+      "z": 55,
+      "createdAt": "2026-08-05T18:08:00.000Z"
+    },
+    {
+      "id": "n_056",
+      "text": "Fix CSV import\nbefore Friday",
+      "x": 468,
+      "y": 350,
+      "color": "#B5EAD7",
+      "z": 56,
+      "createdAt": "2026-08-01T11:12:00.000Z"
+    },
+    {
+      "id": "n_057",
+      "text": "Instrument mobile nav\nasked Priya to confirm",
+      "x": 2195,
+      "y": 441,
+      "color": "#B5EAD7",
+      "z": 57,
+      "createdAt": "2026-08-08T17:43:00.000Z"
+    },
+    {
+      "id": "n_058",
+      "text": "Ship image CDN cache\nlow priority",
+      "x": 94,
+      "y": 532,
+      "color": "#FFE066",
+      "z": 58,
+      "createdAt": "2026-08-01T09:46:00.000Z"
+    },
+    {
+      "id": "n_059",
+      "text": "Document session timeout\nbefore Friday",
+      "x": 2126,
+      "y": 992,
+      "color": "#FFB3BA",
+      "z": 59,
+      "createdAt": "2026-08-08T10:42:00.000Z"
+    },
+    {
+      "id": "n_060",
+      "text": "Roll back analytics events\nafter the release freeze",
+      "x": 2256,
+      "y": 825,
+      "color": "#FFD8A8",
+      "z": 60,
+      "createdAt": "2026-08-05T12:14:00.000Z"
+    },
+    {
+      "id": "n_061",
+      "text": "Migrate pricing page copy\n(needs QA)",
+      "x": 1677,
+      "y": 731,
+      "color": "#FFE066",
+      "z": 61,
+      "createdAt": "2026-08-14T11:00:00.000Z"
+    },
+    {
+      "id": "n_062",
+      "text": "Review image CDN cache\np1 from support",
+      "x": 688,
+      "y": 133,
+      "color": "#FFE066",
+      "z": 62,
+      "createdAt": "2026-08-11T15:55:00.000Z"
+    },
+    {
+      "id": "n_063",
+      "text": "Document mobile nav\nbefore Friday",
+      "x": 1220,
+      "y": 112,
+      "color": "#C7CEEA",
+      "z": 63,
+      "createdAt": "2026-08-03T11:17:00.000Z"
+    },
+    {
+      "id": "n_064",
+      "text": "Test checkout flow\nasked Priya to confirm",
+      "x": 1511,
+      "y": 693,
+      "color": "#FFD8A8",
+      "z": 64,
+      "createdAt": "2026-08-06T12:02:00.000Z"
+    },
+    {
+      "id": "n_065",
+      "text": "Instrument mobile nav\nbefore Friday",
+      "x": 1480,
+      "y": 394,
+      "color": "#FFE066",
+      "z": 65,
+      "createdAt": "2026-08-06T15:05:00.000Z"
+    },
+    {
+      "id": "n_066",
+      "text": "Test image CDN cache\nbefore Friday",
+      "x": 1036,
+      "y": 1053,
+      "color": "#FFE066",
+      "z": 66,
+      "createdAt": "2026-08-02T13:52:00.000Z"
+    },
+    {
+      "id": "n_067",
+      "text": "Review staging deploy\np1 from support",
+      "x": 190,
+      "y": 826,
+      "color": "#FFE066",
+      "z": 67,
+      "createdAt": "2026-08-05T13:40:00.000Z"
+    },
+    {
+      "id": "n_068",
+      "text": "Draft invoice PDF export\n(needs QA)",
+      "x": 1615,
+      "y": 687,
+      "color": "#C7CEEA",
+      "z": 68,
+      "createdAt": "2026-08-03T13:46:00.000Z"
+    },
+    {
+      "id": "n_069",
+      "text": "Chase staging deploy",
+      "x": 2121,
+      "y": 1304,
+      "color": "#C7CEEA",
+      "z": 69,
+      "createdAt": "2026-08-12T17:08:00.000Z"
+    },
+    {
+      "id": "n_070",
+      "text": "Instrument CSV import",
+      "x": 961,
+      "y": 194,
+      "color": "#FFE066",
+      "z": 70,
+      "createdAt": "2026-08-01T11:40:00.000Z"
+    },
+    {
+      "id": "n_071",
+      "text": "Migrate search ranking\np1 from support",
+      "x": 1868,
+      "y": 1163,
+      "color": "#FFE066",
+      "z": 71,
+      "createdAt": "2026-08-11T09:40:00.000Z"
+    },
+    {
+      "id": "n_072",
+      "text": "Document webhook retries\nafter the release freeze",
+      "x": 1100,
+      "y": 26,
+      "color": "#C7CEEA",
+      "z": 72,
+      "createdAt": "2026-08-13T10:47:00.000Z"
+    },
+    {
+      "id": "n_073",
+      "text": "Instrument CSV import\n- blocked on design",
+      "x": 2174,
+      "y": 155,
+      "color": "#C7CEEA",
+      "z": 73,
+      "createdAt": "2026-08-05T10:54:00.000Z"
+    },
+    {
+      "id": "n_074",
+      "text": "Audit webhook retries\nbefore Friday",
+      "x": 965,
+      "y": 1535,
+      "color": "#C7CEEA",
+      "z": 74,
+      "createdAt": "2026-08-08T15:04:00.000Z"
+    },
+    {
+      "id": "n_075",
+      "text": "Test mobile nav",
+      "x": 832,
+      "y": 178,
+      "color": "#FFD8A8",
+      "z": 75,
+      "createdAt": "2026-08-03T14:16:00.000Z"
+    },
+    {
+      "id": "n_076",
+      "text": "Unblock mobile nav\n(needs QA)",
+      "x": 71,
+      "y": 1007,
+      "color": "#FFE066",
+      "z": 76,
+      "createdAt": "2026-08-08T13:43:00.000Z"
+    },
+    {
+      "id": "n_077",
+      "text": "Review pricing page copy\nafter the release freeze",
+      "x": 1211,
+      "y": 1471,
+      "color": "#FFD8A8",
+      "z": 77,
+      "createdAt": "2026-08-05T16:29:00.000Z"
+    },
+    {
+      "id": "n_078",
+      "text": "Test search ranking\nbefore Friday",
+      "x": 1296,
+      "y": 195,
+      "color": "#C7CEEA",
+      "z": 78,
+      "createdAt": "2026-08-01T13:29:00.000Z"
+    },
+    {
+      "id": "n_079",
+      "text": "Review CSV import\nafter the release freeze",
+      "x": 1120,
+      "y": 812,
+      "color": "#FFB3BA",
+      "z": 79,
+      "createdAt": "2026-08-04T10:37:00.000Z"
+    },
+    {
+      "id": "n_080",
+      "text": "Review staging deploy\nasked Priya to confirm",
+      "x": 1492,
+      "y": 291,
+      "color": "#FFD8A8",
+      "z": 80,
+      "createdAt": "2026-08-14T19:32:00.000Z"
+    },
+    {
+      "id": "n_081",
+      "text": "Audit search ranking\nlow priority",
+      "x": 967,
+      "y": 1039,
+      "color": "#C7CEEA",
+      "z": 81,
+      "createdAt": "2026-08-07T09:10:00.000Z"
+    },
+    {
+      "id": "n_082",
+      "text": "Fix dark mode tokens\nafter the release freeze",
+      "x": 1680,
+      "y": 638,
+      "color": "#FFB3BA",
+      "z": 82,
+      "createdAt": "2026-08-07T14:24:00.000Z"
+    },
+    {
+      "id": "n_083",
+      "text": "Migrate search ranking\nlow priority",
+      "x": 27,
+      "y": 684,
+      "color": "#B5EAD7",
+      "z": 83,
+      "createdAt": "2026-08-14T15:07:00.000Z"
+    },
+    {
+      "id": "n_084",
+      "text": "Instrument pricing page copy",
+      "x": 1207,
+      "y": 538,
+      "color": "#B5EAD7",
+      "z": 84,
+      "createdAt": "2026-08-02T15:24:00.000Z"
+    },
+    {
+      "id": "n_085",
+      "text": "Roll back pagination bug\n- blocked on design",
+      "x": 1497,
+      "y": 896,
+      "color": "#B5EAD7",
+      "z": 85,
+      "createdAt": "2026-08-14T09:17:00.000Z"
+    },
+    {
+      "id": "n_086",
+      "text": "Review onboarding email\nasked Priya to confirm",
+      "x": 629,
+      "y": 530,
+      "color": "#B5EAD7",
+      "z": 86,
+      "createdAt": "2026-08-07T17:20:00.000Z"
+    },
+    {
+      "id": "n_087",
+      "text": "Draft seed script\np1 from support",
+      "x": 138,
+      "y": 1312,
+      "color": "#C7CEEA",
+      "z": 87,
+      "createdAt": "2026-08-09T17:13:00.000Z"
+    },
+    {
+      "id": "n_088",
+      "text": "Estimate invoice PDF export",
+      "x": 1702,
+      "y": 943,
+      "color": "#FFD8A8",
+      "z": 88,
+      "createdAt": "2026-08-13T11:41:00.000Z"
+    },
+    {
+      "id": "n_089",
+      "text": "Roll back mobile nav\nafter the release freeze",
+      "x": 220,
+      "y": 1146,
+      "color": "#FFB3BA",
+      "z": 89,
+      "createdAt": "2026-08-03T16:26:00.000Z"
+    },
+    {
+      "id": "n_090",
+      "text": "Migrate mobile nav\nasked Priya to confirm",
+      "x": 1067,
+      "y": 1533,
+      "color": "#B5EAD7",
+      "z": 90,
+      "createdAt": "2026-08-07T19:15:00.000Z"
+    },
+    {
+      "id": "n_091",
+      "text": "Audit dark mode tokens\np1 from support",
+      "x": 510,
+      "y": 362,
+      "color": "#FFB3BA",
+      "z": 91,
+      "createdAt": "2026-08-02T12:32:00.000Z"
+    },
+    {
+      "id": "n_092",
+      "text": "Instrument dark mode tokens\nbefore Friday",
+      "x": 1875,
+      "y": 701,
+      "color": "#C7CEEA",
+      "z": 92,
+      "createdAt": "2026-08-07T11:35:00.000Z"
+    },
+    {
+      "id": "n_093",
+      "text": "Draft webhook retries\n- blocked on design",
+      "x": 735,
+      "y": 720,
+      "color": "#FFD8A8",
+      "z": 93,
+      "createdAt": "2026-08-02T14:15:00.000Z"
+    },
+    {
+      "id": "n_094",
+      "text": "Migrate image CDN cache\nbefore Friday",
+      "x": 102,
+      "y": 1555,
+      "color": "#C7CEEA",
+      "z": 94,
+      "createdAt": "2026-08-07T15:47:00.000Z"
+    },
+    {
+      "id": "n_095",
+      "text": "Document pricing page copy\np1 from support",
+      "x": 1126,
+      "y": 712,
+      "color": "#FFE066",
+      "z": 95,
+      "createdAt": "2026-08-08T13:36:00.000Z"
+    },
+    {
+      "id": "n_096",
+      "text": "Migrate staging deploy\nbefore Friday",
+      "x": 399,
+      "y": 575,
+      "color": "#FFB3BA",
+      "z": 96,
+      "createdAt": "2026-08-07T15:41:00.000Z"
+    },
+    {
+      "id": "n_097",
+      "text": "Test analytics events\nasked Priya to confirm",
+      "x": 109,
+      "y": 280,
+      "color": "#FFE066",
+      "z": 97,
+      "createdAt": "2026-08-07T16:37:00.000Z"
+    },
+    {
+      "id": "n_098",
+      "text": "Test checkout flow\n- blocked on design",
+      "x": 1623,
+      "y": 1101,
+      "color": "#C7CEEA",
+      "z": 98,
+      "createdAt": "2026-08-08T12:50:00.000Z"
+    },
+    {
+      "id": "n_099",
+      "text": "Review webhook retries\n(needs QA)",
+      "x": 642,
+      "y": 1089,
+      "color": "#FFE066",
+      "z": 99,
+      "createdAt": "2026-08-14T19:54:00.000Z"
+    },
+    {
+      "id": "n_100",
+      "text": "Sync on password reset\n- blocked on design",
+      "x": 2278,
+      "y": 100,
+      "color": "#FFE066",
+      "z": 100,
+      "createdAt": "2026-08-13T11:14:00.000Z"
+    },
+    {
+      "id": "n_101",
+      "text": "Chase onboarding email\nasked Priya to confirm",
+      "x": 544,
+      "y": 1303,
+      "color": "#B5EAD7",
+      "z": 101,
+      "createdAt": "2026-08-09T19:27:00.000Z"
+    },
+    {
+      "id": "n_102",
+      "text": "Estimate search ranking\n- blocked on design",
+      "x": 308,
+      "y": 635,
+      "color": "#FFD8A8",
+      "z": 102,
+      "createdAt": "2026-08-10T12:24:00.000Z"
+    },
+    {
+      "id": "n_103",
+      "text": "Audit webhook retries",
+      "x": 62,
+      "y": 1120,
+      "color": "#B5EAD7",
+      "z": 103,
+      "createdAt": "2026-08-08T13:20:00.000Z"
+    },
+    {
+      "id": "n_104",
+      "text": "Unblock webhook retries\nafter the release freeze",
+      "x": 2175,
+      "y": 500,
+      "color": "#FFD8A8",
+      "z": 104,
+      "createdAt": "2026-08-04T09:26:00.000Z"
+    },
+    {
+      "id": "n_105",
+      "text": "Estimate mobile nav",
+      "x": 109,
+      "y": 417,
+      "color": "#C7CEEA",
+      "z": 105,
+      "createdAt": "2026-08-11T19:26:00.000Z"
+    },
+    {
+      "id": "n_106",
+      "text": "Review image CDN cache\nbefore Friday",
+      "x": 1758,
+      "y": 778,
+      "color": "#FFB3BA",
+      "z": 106,
+      "createdAt": "2026-08-08T09:44:00.000Z"
+    },
+    {
+      "id": "n_107",
+      "text": "Migrate analytics events\nlow priority",
+      "x": 1643,
+      "y": 425,
+      "color": "#FFE066",
+      "z": 107,
+      "createdAt": "2026-08-13T13:47:00.000Z"
+    },
+    {
+      "id": "n_108",
+      "text": "Roll back CSV import\n- blocked on design",
+      "x": 860,
+      "y": 1035,
+      "color": "#FFB3BA",
+      "z": 108,
+      "createdAt": "2026-08-05T12:14:00.000Z"
+    },
+    {
+      "id": "n_109",
+      "text": "Test webhook retries\nasked Priya to confirm",
+      "x": 1228,
+      "y": 243,
+      "color": "#FFD8A8",
+      "z": 109,
+      "createdAt": "2026-08-08T18:11:00.000Z"
+    },
+    {
+      "id": "n_110",
+      "text": "Instrument webhook retries\nafter the release freeze",
+      "x": 1728,
+      "y": 1382,
+      "color": "#FFE066",
+      "z": 110,
+      "createdAt": "2026-08-10T11:59:00.000Z"
+    },
+    {
+      "id": "n_111",
+      "text": "Refactor onboarding email\nbefore Friday",
+      "x": 116,
+      "y": 1240,
+      "color": "#FFB3BA",
+      "z": 111,
+      "createdAt": "2026-08-07T09:45:00.000Z"
+    },
+    {
+      "id": "n_112",
+      "text": "Fix auth redirect\np1 from support",
+      "x": 1861,
+      "y": 1478,
+      "color": "#B5EAD7",
+      "z": 112,
+      "createdAt": "2026-08-12T10:05:00.000Z"
+    },
+    {
+      "id": "n_113",
+      "text": "Instrument auth redirect\nlow priority",
+      "x": 801,
+      "y": 399,
+      "color": "#FFD8A8",
+      "z": 113,
+      "createdAt": "2026-08-12T16:02:00.000Z"
+    },
+    {
+      "id": "n_114",
+      "text": "Audit rate limiter\nlow priority",
+      "x": 1378,
+      "y": 926,
+      "color": "#FFB3BA",
+      "z": 114,
+      "createdAt": "2026-08-02T09:05:00.000Z"
+    },
+    {
+      "id": "n_115",
+      "text": "Audit invoice PDF export\nlow priority",
+      "x": 1741,
+      "y": 273,
+      "color": "#FFD8A8",
+      "z": 115,
+      "createdAt": "2026-08-13T12:24:00.000Z"
+    },
+    {
+      "id": "n_116",
+      "text": "Migrate mobile nav\np1 from support",
+      "x": 379,
+      "y": 120,
+      "color": "#C7CEEA",
+      "z": 116,
+      "createdAt": "2026-08-04T14:34:00.000Z"
+    },
+    {
+      "id": "n_117",
+      "text": "Instrument password reset\nbefore Friday",
+      "x": 1344,
+      "y": 765,
+      "color": "#C7CEEA",
+      "z": 117,
+      "createdAt": "2026-08-01T19:26:00.000Z"
+    },
+    {
+      "id": "n_118",
+      "text": "Draft rate limiter",
+      "x": 1558,
+      "y": 91,
+      "color": "#C7CEEA",
+      "z": 118,
+      "createdAt": "2026-08-02T09:16:00.000Z"
+    },
+    {
+      "id": "n_119",
+      "text": "Draft invoice PDF export\nlow priority",
+      "x": 1506,
+      "y": 577,
+      "color": "#B5EAD7",
+      "z": 119,
+      "createdAt": "2026-08-10T09:16:00.000Z"
+    }
+  ]
+}

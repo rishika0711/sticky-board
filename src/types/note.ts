@@ -12,10 +12,11 @@ export interface Note {
 }
 
 export interface SeedNote {
+  id?: string;
   x: number;
   y: number;
-  width: number;
-  height: number;
+  width?: number;
+  height?: number;
   text: string;
   color: NoteColor;
   zIndex: number;

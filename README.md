@@ -11,7 +11,7 @@ npm run dev
 
 Open the URL shown in the terminal (typically `http://localhost:5173`).
 
-To reset the board and reload the 120 seed notes, clear site data for localhost in Chrome DevTools → Application → Local Storage, then refresh.
+To reset the board and reload the 120 seed notes, clear site data for localhost in Chrome DevTools → Application → Local Storage (key `sticky-board-v2`), then refresh.
 
 ## Decisions
 
@@ -38,11 +38,11 @@ New notes default to 200×140px, yellow, centered roughly on the double-click po
 
 ### Persistence: localStorage over IndexedDB
 
-120 notes is a few hundred KB of JSON — well within localStorage limits with simpler hydration than IndexedDB. The board persists text, position, size, colour, z-index, and a `hasSeeded` flag under the key `sticky-board-v1`.
+120 notes is a few hundred KB of JSON — well within localStorage limits with simpler hydration than IndexedDB. The board persists text, position, size, colour, z-index, and a `hasSeeded` flag under the key `sticky-board-v2`.
 
 ### First-run seed
 
-On first visit (no persisted data), the app fetches `public/seed-notes.json` (120 notes) and loads them once. Subsequent reloads restore exactly what you left on the board.
+On first visit (no persisted data), the app fetches `public/seed-notes.json` — the **Circuithouse-provided file** (`{ version, notes }` with hex colours and `z` stacking). A parser maps hex colours to the four sticky colours, applies default note size, preserves seed `id`s, and loads once. Subsequent reloads restore exactly what you left on the board.
 
 ### Resize (bonus)
 
@@ -86,7 +86,6 @@ With 120 notes on screen, dragging one note must not re-render the other 119 on 
 - Notes can be placed or dragged far off the visible viewport with no “fit to view” recovery except scrolling manually.
 - No collision detection — notes overlap freely.
 - Colour/delete controls use hover visibility; keyboard-only users rely on the delete key rather than discovering the ✕ button.
-- `seed-notes.json` uses random positions at generation time; your seeded layout is fixed after first load until you clear localStorage.
 
 ## Stack
 
