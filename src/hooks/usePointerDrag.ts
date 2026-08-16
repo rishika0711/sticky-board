@@ -6,7 +6,7 @@ const DRAG_THRESHOLD_PX = 4;
 interface UsePointerDragOptions {
   noteId: string;
   noteRef: RefObject<HTMLElement | null>;
-  boardRef: RefObject<HTMLElement | null>;
+  canvasRef: RefObject<HTMLElement | null>;
   disabled?: boolean;
   onClickWithoutDrag?: () => void;
 }
@@ -23,7 +23,7 @@ interface DragSession {
 export function usePointerDrag({
   noteId,
   noteRef,
-  boardRef,
+  canvasRef,
   disabled = false,
   onClickWithoutDrag,
 }: UsePointerDragOptions) {
@@ -33,8 +33,8 @@ export function usePointerDrag({
 
   useEffect(() => {
     const noteEl = noteRef.current;
-    const boardEl = boardRef.current;
-    if (!noteEl || !boardEl || disabled) return;
+    const canvasEl = canvasRef.current;
+    if (!noteEl || !canvasEl || disabled) return;
 
     const onPointerDown = (event: PointerEvent) => {
       if (event.button !== 0) return;
@@ -77,9 +77,9 @@ export function usePointerDrag({
         bringToFront(noteId);
       }
 
-      const boardRect = boardEl.getBoundingClientRect();
-      const x = event.clientX - boardRect.left - session.grabOffsetX;
-      const y = event.clientY - boardRect.top - session.grabOffsetY;
+      const canvasRect = canvasEl.getBoundingClientRect();
+      const x = event.clientX - canvasRect.left - session.grabOffsetX;
+      const y = event.clientY - canvasRect.top - session.grabOffsetY;
 
       noteEl.style.left = `${x}px`;
       noteEl.style.top = `${y}px`;
@@ -90,10 +90,10 @@ export function usePointerDrag({
       if (!session || event.pointerId !== session.pointerId) return;
 
       if (session.isDragging) {
-        const boardRect = boardEl.getBoundingClientRect();
+        const canvasRect = canvasEl.getBoundingClientRect();
         const noteRect = noteEl.getBoundingClientRect();
-        const x = noteRect.left - boardRect.left;
-        const y = noteRect.top - boardRect.top;
+        const x = noteRect.left - canvasRect.left;
+        const y = noteRect.top - canvasRect.top;
         updateNote(noteId, { x, y });
         delete noteEl.dataset.dragging;
       } else {
@@ -120,7 +120,7 @@ export function usePointerDrag({
   }, [
     noteId,
     noteRef,
-    boardRef,
+    canvasRef,
     disabled,
     updateNote,
     bringToFront,

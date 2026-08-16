@@ -5,7 +5,7 @@ import { Note } from "./Note";
 import { Toolbar } from "./Toolbar";
 
 export function Board() {
-  const boardRef = useRef<HTMLDivElement>(null);
+  const canvasRef = useRef<HTMLDivElement>(null);
   const createNote = useNotesStore((s) => s.createNote);
   const setSelectedNoteId = useNotesStore((s) => s.setSelectedNoteId);
   const notes = useNotesStore((s) => s.notes);
@@ -18,10 +18,10 @@ export function Board() {
     (event: React.MouseEvent<HTMLDivElement>) => {
       if ((event.target as HTMLElement).closest("[data-note]")) return;
 
-      const boardEl = boardRef.current;
-      if (!boardEl) return;
+      const canvasEl = canvasRef.current;
+      if (!canvasEl) return;
 
-      const rect = boardEl.getBoundingClientRect();
+      const rect = canvasEl.getBoundingClientRect();
       const x = event.clientX - rect.left - 100;
       const y = event.clientY - rect.top - 70;
 
@@ -38,7 +38,6 @@ export function Board() {
     <div className="relative h-full w-full">
       <Toolbar />
       <div
-        ref={boardRef}
         className="board-surface relative h-full w-full overflow-auto"
         onDoubleClick={handleDoubleClick}
         onClick={handleBackgroundClick}
@@ -49,13 +48,16 @@ export function Board() {
           </p>
         )}
 
-        <div className="relative min-h-[2200px] min-w-[3200px]">
+        <div
+          ref={canvasRef}
+          className="relative min-h-[2200px] min-w-[3200px]"
+        >
           {noteIds.map((id) => {
             const note = notes[id];
             if (!note) return null;
             return (
               <div key={id} data-note>
-                <Note note={note} boardRef={boardRef} />
+                <Note note={note} canvasRef={canvasRef} />
               </div>
             );
           })}

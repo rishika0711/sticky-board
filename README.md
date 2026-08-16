@@ -61,6 +61,7 @@ With 120 notes on screen, dragging one note must not re-render the other 119 on 
 1. During drag (and resize), position/size updates write directly to the DOM via element refs (`style.left`, `style.top`, `style.width`, `style.height`). Zustand is **not** updated until `pointerup`.
 2. Each `Note` is wrapped in `React.memo` with a custom comparator on note fields, so sibling notes skip reconciliation when their props are unchanged.
 3. Drag uses pointer capture and a 4px movement threshold so click-to-edit and drag-to-move coexist without spurious store writes.
+4. Pointer coordinates are computed relative to the canvas element (the positioned parent of notes), not the scroll viewport — so drag and create stay accurate after scrolling.
 
 **How I verified:**
 

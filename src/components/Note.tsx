@@ -14,10 +14,10 @@ import { NoteEditor } from "./NoteEditor";
 
 interface NoteProps {
   note: NoteType;
-  boardRef: React.RefObject<HTMLElement | null>;
+  canvasRef: React.RefObject<HTMLElement | null>;
 }
 
-function NoteComponent({ note, boardRef }: NoteProps) {
+function NoteComponent({ note, canvasRef }: NoteProps) {
   const noteRef = useRef<HTMLDivElement>(null);
   const resizeHandleRef = useRef<HTMLDivElement>(null);
   const isSelected = useIsSelected(note.id);
@@ -38,7 +38,7 @@ function NoteComponent({ note, boardRef }: NoteProps) {
   usePointerDrag({
     noteId: note.id,
     noteRef,
-    boardRef,
+    canvasRef,
     disabled: isEditing,
     onClickWithoutDrag: startEditing,
   });
@@ -189,7 +189,7 @@ export const Note = memo(NoteComponent, (prev, next) => {
     a.text === b.text &&
     a.color === b.color &&
     a.zIndex === b.zIndex &&
-    prev.boardRef === next.boardRef
+    prev.canvasRef === next.canvasRef
   );
 });
 
