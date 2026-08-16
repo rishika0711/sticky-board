@@ -1,10 +1,6 @@
-import { useCallback, useRef } from "react";
+import { useCallback, useMemo, useRef } from "react";
 import { useSeedBoard } from "../hooks/useSeedBoard";
-import {
-  useNoteCount,
-  useNoteIds,
-  useNotesStore,
-} from "../store/notesStore";
+import { useNoteCount, useNotesStore } from "../store/notesStore";
 import { Note } from "./Note";
 import { Toolbar } from "./Toolbar";
 
@@ -13,7 +9,7 @@ export function Board() {
   const createNote = useNotesStore((s) => s.createNote);
   const setSelectedNoteId = useNotesStore((s) => s.setSelectedNoteId);
   const notes = useNotesStore((s) => s.notes);
-  const noteIds = useNoteIds();
+  const noteIds = useMemo(() => Object.keys(notes), [notes]);
   const noteCount = useNoteCount();
 
   useSeedBoard();

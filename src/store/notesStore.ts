@@ -132,9 +132,6 @@ export const useTemporalStore = () => useNotesStore.temporal;
 export const useNoteCount = () =>
   useNotesStore((state) => Object.keys(state.notes).length);
 
-export const useNoteIds = () =>
-  useNotesStore((state) => Object.keys(state.notes));
-
 export const useNoteById = (id: string) =>
   useNotesStore((state) => state.notes[id]);
 
@@ -142,10 +139,10 @@ export const useIsSelected = (id: string) =>
   useNotesStore((state) => state.selectedNoteId === id);
 
 export const useCanUndo = () =>
-  useStore(useNotesStore.temporal, (s) => s.pastStates.length > 0);
+  useStore(useNotesStore.temporal, (s) => s.pastStates.length) > 0;
 
 export const useCanRedo = () =>
-  useStore(useNotesStore.temporal, (s) => s.futureStates.length > 0);
+  useStore(useNotesStore.temporal, (s) => s.futureStates.length) > 0;
 
 export const undo = () => useNotesStore.temporal.getState().undo();
 
